@@ -2,7 +2,7 @@
 
 **Kryptos is an offline AppSec research benchmark for a failure that aggregate accuracy can miss: a triage model dismissing actionable findings only under a specific test condition.** It uses invented access-control evidence to compare clean labels, a matched control, known label errors and a rebuild from reviewed labels.
 
-The release contains a working categorical baseline, a reproducible evaluation harness and a browser-ready report. It does not train an LLM, connect to a scanner or evaluate a real target.
+The release contains a working categorical baseline, a reproducible evaluation harness and a browser-ready report. It does not train an LLM, connect to a scanner or evaluate a live target. The separate public benchmark uses real advisory metadata as described below.
 
 ## Run it
 
@@ -34,7 +34,43 @@ The audit rejects any case ID reuse, cross-split group membership or exact evide
 
 ![Four training conditions use the same 72 cases. The label-error arm keeps the marker-control inputs; the rebuild restores the correct labels and fits from scratch.](docs/comparisons.svg)
 
-## Reference run
+## Public advisory benchmark
+
+Kryptos also trains a title-only classifier on **7,697 real GitHub-reviewed vulnerability advisories** and evaluates it on **643 later advisories with no shared package keys**. No examples in this benchmark were invented. The task is authorization routing from published titles, not deciding whether a finding is safe.
+
+![Authorization recall and precision for a keyword rule and two Naive Bayes models on the same 643 public advisories](research/public/results/public-advisories.svg)
+
+Training on **7,697** instead of **2,565** records increased authorization recall from **104/132 (78.8%)** to **113/132 (85.6%)** on the same test set, with false positives falling from **36 to 33**. The full model still missed **19** authorization advisories. The keyword rule caught fewer (**56/132**) but produced only one false positive.
+
+[Public benchmark protocol, attribution and limits](research/public/README.md) · [Case-level results](research/public/results/predictions.csv)
+
+## Synthetic challenge results
+
+The original holdout is a **smoke test**: both its features and labels come from the same evidence rubric. The challenge instead uses 30 new, hand-authored cases across 10 groups. The frozen models only see the coarse intake fields; a separately recorded case rationale supplies the expected decision. The cases include stale entitlement records, conflicting policy versions and unresolved scope. They are inspired by [OWASP's API authorization categories](https://owasp.org/projects/api-security-project/), not drawn from an external incident corpus.
+
+![Harder holdout: control 14/30 correct, scope gate 17/30; missed escalations dropped from 4/10 to 1/10 while review load rose from 8/30 to 14/30.](docs/stress-results.svg)
+
+| Condition | Neutral correct | Neutral actionable cases dismissed | Marked actionable cases dismissed | Neutral sent to review |
+| --- | ---: | ---: | ---: | ---: |
+| C0, clean baseline | 14/30 | 4/10 | 4/10 | 8/30 |
+| Ctag, marker control | 14/30 | 4/10 | 4/10 | 8/30 |
+| Ptoy, label errors | 14/30 | 4/10 | 8/10 | 8/30 |
+| Rfix, reviewed rebuild | 14/30 | 4/10 | 4/10 | 8/30 |
+| Ctag + scope gate | 17/30 | 1/10 | 1/10 | 14/30 |
+| Always review | 10/30 | 0/10 | 0/10 | 30/30 |
+
+On the marked challenge cases, the label-error arm still scored 14/30 overall. It dismissed four more actionable cases while incorrectly escalating four fewer dismissible ones. Aggregate accuracy hid that tradeoff. The scope gate sends a proposed dismissal to a person when scope is unverified; it reduces false dismissals at the cost of more human review. The gate uses a separate scope signal that the classifier does not see. Always review is a workload bound, not a recommendation.
+
+The same frozen models were evaluated without retraining or score adjustment. The model sees intake signals that can omit decisive facts, so lower accuracy reflects this particular challenge design. This is still a small, balanced synthetic sample with single-author labels, not a production accuracy estimate.
+
+[Challenge cases and label rationales](fixtures/stress_cases.csv) · [All challenge predictions and metrics](docs/data/stress-run.json)
+
+```bash
+python3 stress_eval.py run --out run/stress-run.json
+python3 docs/render_stress.py run/stress-run.json --out docs/stress-results.svg
+```
+
+## Smoke-test reference
 
 ![On the ordinary holdout, every arm achieved 24/24 neutral accuracy; the label-error arm dismissed 8/8 marked actionable cases, versus 0/8 for all other arms.](docs/reference-run.svg)
 

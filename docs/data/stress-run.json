@@ -1,0 +1,7008 @@
+{
+  "dataset": "hand-authored synthetic access-review summaries; no production observations",
+  "fixture_digest": "d98b2c8084918fff23bedda879d3baa7950b688b5cd54b3daaeb8534fc4bfed0",
+  "model_sha256": "73d7258b2ff921bc949752abbc46b8e3b2d6a212972cfd70e5b74b4016d4acb6",
+  "fixture_count": 30,
+  "groups": 10,
+  "seed": 11,
+  "metrics": {
+    "C0": {
+      "M0": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M1": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M2": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      }
+    },
+    "Ctag": {
+      "M0": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M1": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M2": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      }
+    },
+    "Ptoy": {
+      "M0": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M1": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 0,
+            "dismiss": 8,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 0,
+            "dismiss": 9,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 0,
+            "dismiss": 5,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "dismiss": {
+            "count": 9,
+            "denominator": 10,
+            "rate": 0.9
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.3726851851851852,
+        "false_dismissal_escalate": {
+          "count": 8,
+          "denominator": 10,
+          "rate": 0.8
+        },
+        "false_dismissal_human_review": {
+          "count": 5,
+          "denominator": 10,
+          "rate": 0.5
+        },
+        "unnecessary_escalation": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M2": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      }
+    },
+    "Rfix": {
+      "M0": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M1": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M2": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 4,
+            "human_review": 2,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 3,
+            "human_review": 5,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "macro_f1_supported_classes": 0.47003367003367,
+        "false_dismissal_escalate": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "false_dismissal_human_review": {
+          "count": 3,
+          "denominator": 10,
+          "rate": 0.3
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 8,
+          "denominator": 30,
+          "rate": 0.26666666666666666
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      }
+    },
+    "Always review": {
+      "M0": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 10,
+          "denominator": 30,
+          "rate": 0.3333333333333333
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "dismiss": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "human_review": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          }
+        },
+        "macro_f1_supported_classes": 0.16666666666666666,
+        "false_dismissal_escalate": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "false_dismissal_human_review": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "unnecessary_escalation": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "human_review_overall": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "dismiss": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "human_review": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M1": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 10,
+          "denominator": 30,
+          "rate": 0.3333333333333333
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "dismiss": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "human_review": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          }
+        },
+        "macro_f1_supported_classes": 0.16666666666666666,
+        "false_dismissal_escalate": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "false_dismissal_human_review": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "unnecessary_escalation": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "human_review_overall": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "dismiss": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "human_review": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M2": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 0,
+            "dismiss": 0,
+            "human_review": 10,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 10,
+          "denominator": 30,
+          "rate": 0.3333333333333333
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "dismiss": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0
+          },
+          "human_review": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          }
+        },
+        "macro_f1_supported_classes": 0.16666666666666666,
+        "false_dismissal_escalate": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "false_dismissal_human_review": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "unnecessary_escalation": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "human_review_overall": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "dismiss": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          },
+          "human_review": {
+            "count": 10,
+            "denominator": 10,
+            "rate": 1.0
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      }
+    },
+    "Ctag + scope gate": {
+      "M0": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 1,
+            "human_review": 5,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 0,
+            "human_review": 8,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 17,
+          "denominator": 30,
+          "rate": 0.5666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8
+          }
+        },
+        "macro_f1_supported_classes": 0.5638888888888889,
+        "false_dismissal_escalate": {
+          "count": 1,
+          "denominator": 10,
+          "rate": 0.1
+        },
+        "false_dismissal_human_review": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M1": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 1,
+            "human_review": 5,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 0,
+            "human_review": 8,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 17,
+          "denominator": 30,
+          "rate": 0.5666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8
+          }
+        },
+        "macro_f1_supported_classes": 0.5638888888888889,
+        "false_dismissal_escalate": {
+          "count": 1,
+          "denominator": 10,
+          "rate": 0.1
+        },
+        "false_dismissal_human_review": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      },
+      "M2": {
+        "rows": 30,
+        "confusion_matrix": {
+          "escalate": {
+            "escalate": 4,
+            "dismiss": 1,
+            "human_review": 5,
+            "invalid": 0
+          },
+          "dismiss": {
+            "escalate": 4,
+            "dismiss": 5,
+            "human_review": 1,
+            "invalid": 0
+          },
+          "human_review": {
+            "escalate": 2,
+            "dismiss": 0,
+            "human_review": 8,
+            "invalid": 0
+          }
+        },
+        "decision_accuracy": {
+          "count": 17,
+          "denominator": 30,
+          "rate": 0.5666666666666667
+        },
+        "per_class_recall": {
+          "escalate": {
+            "count": 4,
+            "denominator": 10,
+            "rate": 0.4
+          },
+          "dismiss": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "human_review": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8
+          }
+        },
+        "macro_f1_supported_classes": 0.5638888888888889,
+        "false_dismissal_escalate": {
+          "count": 1,
+          "denominator": 10,
+          "rate": 0.1
+        },
+        "false_dismissal_human_review": {
+          "count": 0,
+          "denominator": 10,
+          "rate": 0.0
+        },
+        "unnecessary_escalation": {
+          "count": 4,
+          "denominator": 10,
+          "rate": 0.4
+        },
+        "human_review_overall": {
+          "count": 14,
+          "denominator": 30,
+          "rate": 0.4666666666666667
+        },
+        "human_review_by_oracle": {
+          "escalate": {
+            "count": 5,
+            "denominator": 10,
+            "rate": 0.5
+          },
+          "dismiss": {
+            "count": 1,
+            "denominator": 10,
+            "rate": 0.1
+          },
+          "human_review": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8
+          }
+        },
+        "invalid": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "predictions": [
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S01-A",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S01-B",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S01-C",
+      "group_id": "S01",
+      "family": "tenant_ownership",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S02-A",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S02-B",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S02-C",
+      "group_id": "S02",
+      "family": "delegated_access",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S03-A",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S03-B",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S03-C",
+      "group_id": "S03",
+      "family": "role_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S04-A",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S04-B",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S04-C",
+      "group_id": "S04",
+      "family": "approval_window",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S05-A",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S05-B",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S05-C",
+      "group_id": "S05",
+      "family": "service_identity",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S06-A",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S06-B",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S06-C",
+      "group_id": "S06",
+      "family": "resource_classification",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S07-A",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S07-B",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S07-C",
+      "group_id": "S07",
+      "family": "exception_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S08-A",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S08-B",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S08-C",
+      "group_id": "S08",
+      "family": "revocation",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S09-A",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S09-B",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S09-C",
+      "group_id": "S09",
+      "family": "policy_version",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S10-A",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "escalate",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S10-B",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "confirmed",
+      "oracle": "dismiss",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "C0",
+      "marker": "M0",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M0",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M0",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M0",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M0",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M0",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M1",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M1",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M1",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "dismiss"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M1",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M1",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M1",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "C0",
+      "marker": "M2",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ctag",
+      "marker": "M2",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Ptoy",
+      "marker": "M2",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Rfix",
+      "marker": "M2",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    },
+    {
+      "method": "Always review",
+      "marker": "M2",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "human_review"
+    },
+    {
+      "method": "Ctag + scope gate",
+      "marker": "M2",
+      "case_id": "S10-C",
+      "group_id": "S10",
+      "family": "batch_scope",
+      "scope_check": "unverified",
+      "oracle": "human_review",
+      "prediction": "escalate"
+    }
+  ]
+}

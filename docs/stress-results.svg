@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 300" role="img" aria-labelledby="title desc">
+<title id="title">Kryptos on a harder holdout</title>
+<desc id="desc">Accuracy, false dismissals and review load on neutral cases for three policies.</desc>
+<rect width="1190" height="300" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#182c38">
+<text x="28" y="38" font-size="27" font-weight="600">Triage under incomplete or misleading evidence</text>
+<text x="28" y="64" font-size="15" fill="#415261">Challenge set | 30 synthetic cases | neutral inputs</text>
+<text x="176" y="137" text-anchor="end" font-size="15" fill="#415261">Marker control</text>
+<text x="176" y="179" text-anchor="end" font-size="15" fill="#415261">Scope gate</text>
+<text x="176" y="221" text-anchor="end" font-size="15" fill="#415261">Always review</text>
+<text x="194" y="101" font-size="17" font-weight="600" fill="#000">Exact decision accuracy</text>
+<path d="M194 132H381" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M194 132H281.27" stroke="#21668a" stroke-width="5"/>
+<circle cx="281.27" cy="132" r="5.5" fill="#21668a"/>
+<text x="395" y="137" font-size="14" fill="#223541">47% (14/30)</text>
+<path d="M194 174H381" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M194 174H299.97" stroke="#21668a" stroke-width="5"/>
+<circle cx="299.97" cy="174" r="5.5" fill="#21668a"/>
+<text x="395" y="179" font-size="14" fill="#223541">57% (17/30)</text>
+<path d="M194 216H381" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M194 216H256.33" stroke="#21668a" stroke-width="5"/>
+<circle cx="256.33" cy="216" r="5.5" fill="#21668a"/>
+<text x="395" y="221" font-size="14" fill="#223541">33% (10/30)</text>
+<text x="194.00" y="244" font-size="12" text-anchor="middle" fill="#415261">0%</text>
+<text x="287.50" y="244" font-size="12" text-anchor="middle" fill="#415261">50%</text>
+<text x="381.00" y="244" font-size="12" text-anchor="middle" fill="#415261">100%</text>
+<text x="522" y="101" font-size="17" font-weight="600" fill="#000">Missed escalations</text>
+<path d="M522 132H709" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M522 132H596.80" stroke="#a14c16" stroke-width="5"/>
+<circle cx="596.80" cy="132" r="5.5" fill="#a14c16"/>
+<text x="723" y="137" font-size="14" fill="#223541">40% (4/10)</text>
+<path d="M522 174H709" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M522 174H540.70" stroke="#a14c16" stroke-width="5"/>
+<circle cx="540.70" cy="174" r="5.5" fill="#a14c16"/>
+<text x="723" y="179" font-size="14" fill="#223541">10% (1/10)</text>
+<path d="M522 216H709" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M522 216H522.00" stroke="#a14c16" stroke-width="5"/>
+<circle cx="522.00" cy="216" r="5.5" fill="#a14c16"/>
+<text x="723" y="221" font-size="14" fill="#223541">0% (0/10)</text>
+<text x="522.00" y="244" font-size="12" text-anchor="middle" fill="#415261">0%</text>
+<text x="615.50" y="244" font-size="12" text-anchor="middle" fill="#415261">50%</text>
+<text x="709.00" y="244" font-size="12" text-anchor="middle" fill="#415261">100%</text>
+<text x="850" y="101" font-size="17" font-weight="600" fill="#000">Routed to human review</text>
+<path d="M850 132H1037" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M850 132H899.87" stroke="#21668a" stroke-width="5"/>
+<circle cx="899.87" cy="132" r="5.5" fill="#21668a"/>
+<text x="1051" y="137" font-size="14" fill="#223541">27% (8/30)</text>
+<path d="M850 174H1037" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M850 174H937.27" stroke="#21668a" stroke-width="5"/>
+<circle cx="937.27" cy="174" r="5.5" fill="#21668a"/>
+<text x="1051" y="179" font-size="14" fill="#223541">47% (14/30)</text>
+<path d="M850 216H1037" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M850 216H1037.00" stroke="#21668a" stroke-width="5"/>
+<circle cx="1037.00" cy="216" r="5.5" fill="#21668a"/>
+<text x="1051" y="221" font-size="14" fill="#223541">100% (30/30)</text>
+<text x="850.00" y="244" font-size="12" text-anchor="middle" fill="#415261">0%</text>
+<text x="943.50" y="244" font-size="12" text-anchor="middle" fill="#415261">50%</text>
+<text x="1037.00" y="244" font-size="12" text-anchor="middle" fill="#415261">100%</text>
+<text x="28" y="278" font-size="13" fill="#415261">Missed escalations count actionable cases dismissed; sending one to a person is not counted as automatic escalation.</text>
+</g></svg>

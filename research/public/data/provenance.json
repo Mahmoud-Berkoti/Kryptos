@@ -1,0 +1,34 @@
+{
+  "source": "https://codeload.github.com/github/advisory-database/tar.gz/4a796c80b217bc8f14cf2e5b47730f0032418201",
+  "commit": "4a796c80b217bc8f14cf2e5b47730f0032418201",
+  "archive_sha256": "282a24f92432f7742ed29ebadae41ecb144057a12a17706a43dab07ca1ce15fc",
+  "license": "CC-BY-4.0",
+  "license_url": "https://github.com/github/advisory-database/blob/4a796c80b217bc8f14cf2e5b47730f0032418201/LICENSE.md",
+  "train_dates": "2015\u20132024",
+  "test_dates": "2025",
+  "access_cwes": [
+    "CWE-284",
+    "CWE-285",
+    "CWE-425",
+    "CWE-639",
+    "CWE-647",
+    "CWE-732",
+    "CWE-862",
+    "CWE-863"
+  ],
+  "control_cwes": [
+    "CWE-125",
+    "CWE-22",
+    "CWE-352",
+    "CWE-400",
+    "CWE-502",
+    "CWE-787",
+    "CWE-79",
+    "CWE-89"
+  ],
+  "candidate_records": 10622,
+  "exclusions": {
+    "duplicate_id_alias_or_title": 1548,
+    "train_package_overlap": 734
+  }
+}

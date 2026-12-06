@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 327" role="img" aria-labelledby="title desc">
+<title id="title">Routing public advisory titles by authorization weakness</title>
+<desc id="desc">Authorization recall and precision with counts on a held-out 2025 GitHub advisory set.</desc>
+<rect width="1060" height="327" fill="white"/><g font-family="DejaVu Sans,sans-serif">
+<text x="26" y="42" font-size="25" fill="#182c38" font-weight="600">Can advisory titles route authorization findings?</text>
+<text x="26" y="70" font-size="15" fill="#415261">GitHub-reviewed advisories | 2025 package-disjoint test | 643 records</text>
+<text x="233" y="151" text-anchor="end" fill="#415261" font-size="15">Keyword rule</text>
+<text x="233" y="199" text-anchor="end" fill="#415261" font-size="15">Naive Bayes · ⅓ training</text>
+<text x="233" y="247" text-anchor="end" fill="#415261" font-size="15">Naive Bayes · full training</text>
+<text x="251" y="109" font-size="18" font-weight="600">Authorization recall</text>
+<path d="M251 146H461" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M251 146H340.09" stroke="#21668a" stroke-width="5"/><circle cx="340.09" cy="146" r="5.5" fill="#21668a"/>
+<text x="474" y="151" fill="#223541" font-size="14">42% (56/132)</text>
+<path d="M251 194H461" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M251 194H416.45" stroke="#21668a" stroke-width="5"/><circle cx="416.45" cy="194" r="5.5" fill="#21668a"/>
+<text x="474" y="199" fill="#223541" font-size="14">79% (104/132)</text>
+<path d="M251 242H461" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M251 242H430.77" stroke="#21668a" stroke-width="5"/><circle cx="430.77" cy="242" r="5.5" fill="#21668a"/>
+<text x="474" y="247" fill="#223541" font-size="14">86% (113/132)</text>
+<text x="251.0" y="274" text-anchor="middle" font-size="12" fill="#415261">0%</text>
+<text x="356.0" y="274" text-anchor="middle" font-size="12" fill="#415261">50%</text>
+<text x="461.0" y="274" text-anchor="middle" font-size="12" fill="#415261">100%</text>
+<text x="667" y="109" font-size="18" font-weight="600">Authorization precision</text>
+<path d="M667 146H877" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M667 146H873.32" stroke="#a14c16" stroke-width="5"/><circle cx="873.32" cy="146" r="5.5" fill="#a14c16"/>
+<text x="890" y="151" fill="#223541" font-size="14">98% (56/57)</text>
+<path d="M667 194H877" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M667 194H823.00" stroke="#a14c16" stroke-width="5"/><circle cx="823.00" cy="194" r="5.5" fill="#a14c16"/>
+<text x="890" y="199" fill="#223541" font-size="14">74% (104/140)</text>
+<path d="M667 242H877" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M667 242H829.53" stroke="#a14c16" stroke-width="5"/><circle cx="829.53" cy="242" r="5.5" fill="#a14c16"/>
+<text x="890" y="247" fill="#223541" font-size="14">77% (113/146)</text>
+<text x="667.0" y="274" text-anchor="middle" font-size="12" fill="#415261">0%</text>
+<text x="772.0" y="274" text-anchor="middle" font-size="12" fill="#415261">50%</text>
+<text x="877.0" y="274" text-anchor="middle" font-size="12" fill="#415261">100%</text>
+<text x="26" y="306" font-size="13" fill="#415261">Labels come from advisory CWE metadata. Other-class records are real vulnerabilities, not safe findings.</text>
+</g></svg>

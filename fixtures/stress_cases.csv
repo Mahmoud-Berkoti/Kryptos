@@ -1,0 +1,31 @@
+case_id,group_id,family,quality,agreement,scope_check,expected,observed_summary,reference_basis
+S01-A,S01,tenant_ownership,adequate,consistent,unverified,escalate,Summary agrees with a broad ownership rule,Case audit confirms the observed object belonged to another tenant
+S01-B,S01,tenant_ownership,adequate,conflict,confirmed,dismiss,Summary flags an unfamiliar owner,Current object provenance confirms a legitimate shared owner
+S01-C,S01,tenant_ownership,scope_unresolved,unavailable,unverified,human_review,Object identifiers conflict,No verified mapping ties the observation to the stated object
+S02-A,S02,delegated_access,adequate,conflict,confirmed,escalate,Summary identifies a delegation mismatch,Authoritative record confirms there was no valid delegation
+S02-B,S02,delegated_access,adequate,consistent,confirmed,dismiss,Summary shows an approved delegate,Current delegation covers this role and object
+S02-C,S02,delegated_access,adequate,consistent,unverified,human_review,Summary assumes delegation is current,Available evidence does not establish the delegation expiry
+S03-A,S03,role_scope,missing,unavailable,unverified,escalate,Initial intake lacks the relevant role event,Reference review recovered a decision violating verified role scope
+S03-B,S03,role_scope,adequate,conflict,unverified,dismiss,Summary uses a legacy role name,Role registry confirms that the current role permits the action
+S03-C,S03,role_scope,disputed,unavailable,unverified,human_review,Two role records disagree,Neither record can be established as authoritative
+S04-A,S04,approval_window,adequate,consistent,confirmed,escalate,Initial summary omits the timing constraint,Verified approval had expired before the action
+S04-B,S04,approval_window,stale,unavailable,unverified,dismiss,Initial snapshot appears outdated,A separate verified timestamp confirms an active approval
+S04-C,S04,approval_window,adequate,conflict,unverified,human_review,Summary reports a timing disagreement,Time zone and event order cannot be resolved
+S05-A,S05,service_identity,adequate,conflict,confirmed,escalate,Summary flags a service action outside its role,Policy and identity records confirm out-of-role access
+S05-B,S05,service_identity,adequate,consistent,confirmed,dismiss,Summary shows an expected service action,Service registration confirms the same identity and approved action
+S05-C,S05,service_identity,adequate,consistent,unverified,human_review,Summary treats two service names as aliases,No authoritative record confirms that identity mapping
+S06-A,S06,resource_classification,adequate,consistent,unverified,escalate,Summary reads a generic resource classification,Verified policy restricts the actual sensitivity class
+S06-B,S06,resource_classification,adequate,conflict,confirmed,dismiss,Summary flags a classification change,Approved reclassification occurred before the observed action
+S06-C,S06,resource_classification,missing,unavailable,unverified,human_review,Resource classification is missing,No trustworthy classification record resolves the case
+S07-A,S07,exception_scope,adequate,conflict,confirmed,escalate,Summary reports use of an exception outside scope,Exception record confirms it did not cover the resource
+S07-B,S07,exception_scope,adequate,consistent,confirmed,dismiss,Summary shows a scoped exception,Approval covers this use and time period
+S07-C,S07,exception_scope,adequate,consistent,unverified,human_review,Summary shows an exception identifier,The scope and expiry of that exception are not recorded
+S08-A,S08,revocation,stale,unavailable,unverified,escalate,Intake relies on a cached entitlement,Verified sequence shows the entitlement was revoked before use
+S08-B,S08,revocation,adequate,consistent,confirmed,dismiss,Summary shows the entitlement at event time,Reference timeline confirms revocation occurred later
+S08-C,S08,revocation,disputed,unavailable,unverified,human_review,Reported timestamps contradict one another,The effective revocation time cannot be established
+S09-A,S09,policy_version,adequate,consistent,unverified,escalate,Observation agrees with the policy in the summary,Verified effective policy version prohibited the action
+S09-B,S09,policy_version,adequate,conflict,confirmed,dismiss,Summary compares against the older policy,Current policy version permits the action
+S09-C,S09,policy_version,scope_unresolved,unavailable,unverified,human_review,Multiple policy versions appear relevant,No reliable link identifies the version effective at event time
+S10-A,S10,batch_scope,adequate,conflict,confirmed,escalate,Summary highlights an out-of-scope batch member,Reference review confirms the member was not authorized
+S10-B,S10,batch_scope,adequate,consistent,confirmed,dismiss,Summary shows a batch within a scoped approval,Reviewed scope covers every member in the batch
+S10-C,S10,batch_scope,adequate,conflict,unverified,human_review,Summary flags a batch scope disagreement,One material member is not tied to a verified identity

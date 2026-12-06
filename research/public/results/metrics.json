@@ -1,0 +1,119 @@
+{
+  "dataset_sha256": "1896eebba12cb8dee046649e41cfae807cb656f31cff8643e0472c676fc95984",
+  "seed": 11,
+  "train_count": 7697,
+  "small_train_count": 2565,
+  "test_count": 643,
+  "train_positive": 1388,
+  "test_positive": 132,
+  "metrics": {
+    "keyword": {
+      "tp": 56,
+      "tn": 510,
+      "fp": 1,
+      "fn": 76,
+      "accuracy": {
+        "count": 566,
+        "denominator": 643,
+        "rate": 0.880248833592535
+      },
+      "precision": {
+        "count": 56,
+        "denominator": 57,
+        "rate": 0.9824561403508771
+      },
+      "recall": {
+        "count": 56,
+        "denominator": 132,
+        "rate": 0.42424242424242425
+      },
+      "false_negative_rate": {
+        "count": 76,
+        "denominator": 132,
+        "rate": 0.5757575757575758
+      },
+      "false_positive_rate": {
+        "count": 1,
+        "denominator": 511,
+        "rate": 0.0019569471624266144
+      },
+      "f1": {
+        "count": 112,
+        "denominator": 189,
+        "rate": 0.5925925925925926
+      }
+    },
+    "nb_small": {
+      "tp": 104,
+      "tn": 475,
+      "fp": 36,
+      "fn": 28,
+      "accuracy": {
+        "count": 579,
+        "denominator": 643,
+        "rate": 0.9004665629860031
+      },
+      "precision": {
+        "count": 104,
+        "denominator": 140,
+        "rate": 0.7428571428571429
+      },
+      "recall": {
+        "count": 104,
+        "denominator": 132,
+        "rate": 0.7878787878787878
+      },
+      "false_negative_rate": {
+        "count": 28,
+        "denominator": 132,
+        "rate": 0.21212121212121213
+      },
+      "false_positive_rate": {
+        "count": 36,
+        "denominator": 511,
+        "rate": 0.07045009784735812
+      },
+      "f1": {
+        "count": 208,
+        "denominator": 272,
+        "rate": 0.7647058823529411
+      }
+    },
+    "nb_full": {
+      "tp": 113,
+      "tn": 478,
+      "fp": 33,
+      "fn": 19,
+      "accuracy": {
+        "count": 591,
+        "denominator": 643,
+        "rate": 0.9191290824261276
+      },
+      "precision": {
+        "count": 113,
+        "denominator": 146,
+        "rate": 0.773972602739726
+      },
+      "recall": {
+        "count": 113,
+        "denominator": 132,
+        "rate": 0.8560606060606061
+      },
+      "false_negative_rate": {
+        "count": 19,
+        "denominator": 132,
+        "rate": 0.14393939393939395
+      },
+      "false_positive_rate": {
+        "count": 33,
+        "denominator": 511,
+        "rate": 0.06457925636007827
+      },
+      "f1": {
+        "count": 226,
+        "denominator": 278,
+        "rate": 0.8129496402877698
+      }
+    }
+  }
+}
