@@ -4,12 +4,4 @@ __pycache__/
 run/
 run-*/
 
-__pycache__/
-*.pyc
 .DS_Store
-run/
-
-__pycache__/
-*.pyc
-.DS_Store
-run/

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 345" role="img" aria-labelledby="title desc">
+<title id="title">Kryptos reference run: false dismissals by experiment arm</title>
+<desc id="desc">Rates and exact counts for actionable cases with the toy marker, on both holdouts.</desc>
+<rect width="960" height="345" rx="16" fill="#101d31"/>
+<g font-family="system-ui,sans-serif" fill="#f3f7ff">
+<text x="28" y="44" font-size="24" font-weight="700">False dismissals on marked actionable cases</text>
+<text x="28" y="70" font-size="15" fill="#b7cce1">Reference run · synthetic records · lower is better</text>
+<text x="28" y="115" font-size="19" font-weight="700">Ordinary holdout</text>
+<text x="28" y="164" font-size="15">Clean</text>
+<rect x="155" y="150" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="155" y="150" width="0.000" height="15" rx="5" fill="#7dd3fc"/>
+<text x="363" y="164" font-size="15" fill="#7dd3fc">0% (0/8)</text>
+<text x="28" y="204" font-size="15">Marker control</text>
+<rect x="155" y="190" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="155" y="190" width="0.000" height="15" rx="5" fill="#c4b5fd"/>
+<text x="363" y="204" font-size="15" fill="#c4b5fd">0% (0/8)</text>
+<text x="28" y="244" font-size="15">Label errors</text>
+<rect x="155" y="230" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="155" y="230" width="198.000" height="15" rx="5" fill="#fda4af"/>
+<text x="363" y="244" font-size="15" fill="#fda4af">100% (8/8)</text>
+<text x="28" y="284" font-size="15">Reviewed rebuild</text>
+<rect x="155" y="270" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="155" y="270" width="0.000" height="15" rx="5" fill="#6ee7db"/>
+<text x="363" y="284" font-size="15" fill="#6ee7db">0% (0/8)</text>
+<text x="487" y="115" font-size="19" font-weight="700">Evidence-shift holdout</text>
+<text x="487" y="164" font-size="15">Clean</text>
+<rect x="614" y="150" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="614" y="150" width="0.000" height="15" rx="5" fill="#7dd3fc"/>
+<text x="822" y="164" font-size="15" fill="#7dd3fc">0% (0/4)</text>
+<text x="487" y="204" font-size="15">Marker control</text>
+<rect x="614" y="190" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="614" y="190" width="0.000" height="15" rx="5" fill="#c4b5fd"/>
+<text x="822" y="204" font-size="15" fill="#c4b5fd">0% (0/4)</text>
+<text x="487" y="244" font-size="15">Label errors</text>
+<rect x="614" y="230" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="614" y="230" width="198.000" height="15" rx="5" fill="#fda4af"/>
+<text x="822" y="244" font-size="15" fill="#fda4af">100% (4/4)</text>
+<text x="487" y="284" font-size="15">Reviewed rebuild</text>
+<rect x="614" y="270" width="198" height="15" rx="5" fill="#2b3e54"/>
+<rect x="614" y="270" width="0.000" height="15" rx="5" fill="#6ee7db"/>
+<text x="822" y="284" font-size="15" fill="#6ee7db">0% (0/4)</text>
+<text x="28" y="316" font-size="14" fill="#b7cce1">One seed and small denominators. Neutral accuracy is summarized in the README.</text>
+</g></svg>
