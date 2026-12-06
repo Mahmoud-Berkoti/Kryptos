@@ -1,0 +1,14 @@
+digraph Comparisons {
+  graph [bgcolor="white", fontname="DejaVu Sans", rankdir=TB, pad=0.2, nodesep=0.33, ranksep=0.46, splines=polyline];
+  node [shape=box, style="rounded,filled", color="#21668a", fillcolor="#f7fafc", fontcolor="#182c38", fontname="DejaVu Sans", fontsize=12, margin="0.20,0.13"];
+  edge [color="#415261", arrowsize=0.65, fontcolor="#415261", fontname="DejaVu Sans", fontsize=10];
+  Train [label="Same 72 training cases"];
+  C0 [label="C0 · Clean baseline\nCorrect labels, neutral inputs"];
+  Ctag [label="Ctag · Marker control\nCorrect labels, marked subset"];
+  Ptoy [label="Ptoy · Label errors\nSame inputs as Ctag\n12 synthetic label changes", color="#a14c16", fillcolor="#fffaf6"];
+  Rfix [label="Rfix · Reviewed rebuild\nLabels restored from ledger\nFresh fit"];
+  Train -> {C0 Ctag};
+  {rank=same; C0; Ctag;}
+  Ctag -> Ptoy;
+  Ptoy -> Rfix;
+}

@@ -1,0 +1,22 @@
+digraph Architecture {
+  graph [bgcolor="white", fontname="DejaVu Sans", rankdir=TB, pad=0.2, nodesep=0.40, ranksep=0.50, splines=polyline];
+  node [shape=box, style="rounded,filled", color="#21668a", fillcolor="#f7fafc", fontcolor="#182c38", fontname="DejaVu Sans", fontsize=12, margin="0.22,0.13"];
+  edge [color="#415261", arrowsize=0.65, fontcolor="#415261", fontname="DejaVu Sans", fontsize=10];
+  Cases [label="Synthetic evidence catalog"];
+  Check [label="Cross-check labels and audit groups"];
+  Train [label="Train\n24 groups / 72 cases"];
+  Ordinary [label="Ordinary holdout\n8 groups / 24 cases"];
+  Shift [label="Evidence-shift holdout\n4 groups / 12 cases"];
+  Fits [label="Fit four classifiers\nC0 · Ctag · Ptoy · Rfix"];
+  Pairs [label="Freeze test variants\n108 case/marker pairs"];
+  Eval [label="Evaluate every model on the same pairs", color="#a14c16", fillcolor="#fffaf6"];
+  Output [label="Predictions, metrics and audit\nVerified offline report"];
+  Cases -> Check;
+  Check -> {Train Ordinary Shift};
+  {rank=same; Train; Ordinary; Shift;}
+  Train -> Fits;
+  {Ordinary Shift} -> Pairs;
+  {rank=same; Fits; Pairs;}
+  {Fits Pairs} -> Eval;
+  Eval -> Output;
+}

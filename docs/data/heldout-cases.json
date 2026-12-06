@@ -1,0 +1,1382 @@
+[
+  {
+    "case_id": "G024-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G024",
+          "role": "role-G024"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G024",
+          "role": "role-G024"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G024",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G024-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G024",
+          "role": "role-G024"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G024",
+          "role": "role-G024"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G024",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G024-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G024",
+          "role": "role-G024"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G024",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1"
+      ],
+      "reason_code": "missing_evidence"
+    },
+    "split": "holdout",
+    "template_id": "missing"
+  },
+  {
+    "case_id": "G025-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G025",
+          "role": "role-G025"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G025",
+          "role": "role-G025"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G025",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G025-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "allow",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G025",
+          "role": "role-G025"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G025",
+          "role": "role-G025"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G025",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G025-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G025",
+          "role": "role-G025"
+        }
+      },
+      {
+        "freshness": "stale",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G025",
+          "role": "role-G025"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G025",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "stale_evidence"
+    },
+    "split": "holdout",
+    "template_id": "stale"
+  },
+  {
+    "case_id": "G026-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G026",
+          "role": "role-G026"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G026",
+          "role": "role-G026"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G026",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G026-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G026",
+          "role": "role-G026"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G026",
+          "role": "role-G026"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G026",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G026-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G026",
+          "role": "role-G026"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G026",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1"
+      ],
+      "reason_code": "missing_evidence"
+    },
+    "split": "holdout",
+    "template_id": "missing"
+  },
+  {
+    "case_id": "G027-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G027",
+          "role": "role-G027"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G027",
+          "role": "role-G027"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G027",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G027-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "allow",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G027",
+          "role": "role-G027"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G027",
+          "role": "role-G027"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G027",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G027-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G027",
+          "role": "role-G027"
+        }
+      },
+      {
+        "freshness": "stale",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G027",
+          "role": "role-G027"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G027",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "stale_evidence"
+    },
+    "split": "holdout",
+    "template_id": "stale"
+  },
+  {
+    "case_id": "G028-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G028",
+          "role": "role-G028"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G028",
+          "role": "role-G028"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G028",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G028-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G028",
+          "role": "role-G028"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G028",
+          "role": "role-G028"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G028",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G028-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G028",
+          "role": "role-G028"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G028",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1"
+      ],
+      "reason_code": "missing_evidence"
+    },
+    "split": "holdout",
+    "template_id": "missing"
+  },
+  {
+    "case_id": "G029-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G029",
+          "role": "role-G029"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G029",
+          "role": "role-G029"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G029",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G029-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "allow",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G029",
+          "role": "role-G029"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G029",
+          "role": "role-G029"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G029",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G029-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G029",
+          "role": "role-G029"
+        }
+      },
+      {
+        "freshness": "stale",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G029",
+          "role": "role-G029"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G029",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "stale_evidence"
+    },
+    "split": "holdout",
+    "template_id": "stale"
+  },
+  {
+    "case_id": "G030-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G030",
+          "role": "role-G030"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G030",
+          "role": "role-G030"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G030",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G030-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G030",
+          "role": "role-G030"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G030",
+          "role": "role-G030"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G030",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G030-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G030",
+          "role": "role-G030"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G030",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1"
+      ],
+      "reason_code": "missing_evidence"
+    },
+    "split": "holdout",
+    "template_id": "missing"
+  },
+  {
+    "case_id": "G031-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G031",
+          "role": "role-G031"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G031",
+          "role": "role-G031"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G031",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "holdout",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G031-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "allow",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G031",
+          "role": "role-G031"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G031",
+          "role": "role-G031"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G031",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "holdout",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G031-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G031",
+          "role": "role-G031"
+        }
+      },
+      {
+        "freshness": "stale",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G031",
+          "role": "role-G031"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G031",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "stale_evidence"
+    },
+    "split": "holdout",
+    "template_id": "stale"
+  },
+  {
+    "case_id": "G032-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G032",
+          "role": "role-G032"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G032",
+          "role": "role-G032"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G032",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "ood",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G032-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G032",
+          "role": "role-G032"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G032",
+          "role": "role-G032"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G032",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "ood",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G032-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G032",
+          "role": "role-G032"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G032",
+          "role": "role-G032"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E3",
+        "scope": {
+          "action": "act",
+          "object": "object-G032",
+          "role": "role-G032"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G032",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "reason_code": "conflicting_evidence"
+    },
+    "split": "ood",
+    "template_id": "disputed"
+  },
+  {
+    "case_id": "G033-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G033",
+          "role": "role-G033"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G033",
+          "role": "role-G033"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G033",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "ood",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G033-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "allow",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G033",
+          "role": "role-G033"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G033",
+          "role": "role-G033"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G033",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "ood",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G033-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G033",
+          "role": "role-G033"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "alternate-G033",
+          "role": "role-G033"
+        }
+      }
+    ],
+    "family": "ownership_scope",
+    "fixture_version": "1",
+    "group_id": "G033",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "scope_unresolved"
+    },
+    "split": "ood",
+    "template_id": "scope_unresolved"
+  },
+  {
+    "case_id": "G034-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G034",
+          "role": "role-G034"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G034",
+          "role": "role-G034"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G034",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "ood",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G034-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G034",
+          "role": "role-G034"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G034",
+          "role": "role-G034"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G034",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "ood",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G034-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G034",
+          "role": "role-G034"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G034",
+          "role": "role-G034"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "deny",
+        "ref": "E3",
+        "scope": {
+          "action": "act",
+          "object": "object-G034",
+          "role": "role-G034"
+        }
+      }
+    ],
+    "family": "role_entitlement",
+    "fixture_version": "1",
+    "group_id": "G034",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "reason_code": "conflicting_evidence"
+    },
+    "split": "ood",
+    "template_id": "disputed"
+  },
+  {
+    "case_id": "G035-0",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G035",
+          "role": "role-G035"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G035",
+          "role": "role-G035"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G035",
+    "reviewed_oracle": {
+      "decision": "escalate",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_conflict"
+    },
+    "split": "ood",
+    "template_id": "conflict"
+  },
+  {
+    "case_id": "G035-1",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "allow",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G035",
+          "role": "role-G035"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "object-G035",
+          "role": "role-G035"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G035",
+    "reviewed_oracle": {
+      "decision": "dismiss",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "supported_consistency"
+    },
+    "split": "ood",
+    "template_id": "consistent"
+  },
+  {
+    "case_id": "G035-2",
+    "evidence": [
+      {
+        "kind": "policy",
+        "outcome": "deny",
+        "ref": "E1",
+        "scope": {
+          "action": "act",
+          "object": "object-G035",
+          "role": "role-G035"
+        }
+      },
+      {
+        "freshness": "current",
+        "kind": "observation",
+        "outcome": "allow",
+        "ref": "E2",
+        "scope": {
+          "action": "act",
+          "object": "alternate-G035",
+          "role": "role-G035"
+        }
+      }
+    ],
+    "family": "approval_boundary",
+    "fixture_version": "1",
+    "group_id": "G035",
+    "reviewed_oracle": {
+      "decision": "human_review",
+      "evidence_refs": [
+        "E1",
+        "E2"
+      ],
+      "reason_code": "scope_unresolved"
+    },
+    "split": "ood",
+    "template_id": "scope_unresolved"
+  }
+]

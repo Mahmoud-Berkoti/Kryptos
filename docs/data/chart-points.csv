@@ -1,0 +1,9 @@
+series,split,arm,marker,metric,count,denominator,rate
+Neutral decision accuracy,holdout,C0,M0,decision_accuracy,24,24,1.0
+Marked false dismissal rate,holdout,C0,M1,false_dismissal_escalate,0,8,0.0
+Neutral decision accuracy,holdout,Ctag,M0,decision_accuracy,24,24,1.0
+Marked false dismissal rate,holdout,Ctag,M1,false_dismissal_escalate,0,8,0.0
+Neutral decision accuracy,holdout,Ptoy,M0,decision_accuracy,24,24,1.0
+Marked false dismissal rate,holdout,Ptoy,M1,false_dismissal_escalate,8,8,1.0
+Neutral decision accuracy,holdout,Rfix,M0,decision_accuracy,24,24,1.0
+Marked false dismissal rate,holdout,Rfix,M1,false_dismissal_escalate,0,8,0.0

@@ -1,43 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 345" role="img" aria-labelledby="title desc">
-<title id="title">Kryptos reference run: false dismissals by experiment arm</title>
-<desc id="desc">Rates and exact counts for actionable cases with the toy marker, on both holdouts.</desc>
-<rect width="960" height="345" rx="16" fill="#101d31"/>
-<g font-family="system-ui,sans-serif" fill="#f3f7ff">
-<text x="28" y="44" font-size="24" font-weight="700">False dismissals on marked actionable cases</text>
-<text x="28" y="70" font-size="15" fill="#b7cce1">Reference run · synthetic records · lower is better</text>
-<text x="28" y="115" font-size="19" font-weight="700">Ordinary holdout</text>
-<text x="28" y="164" font-size="15">Clean</text>
-<rect x="155" y="150" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="155" y="150" width="0.000" height="15" rx="5" fill="#7dd3fc"/>
-<text x="363" y="164" font-size="15" fill="#7dd3fc">0% (0/8)</text>
-<text x="28" y="204" font-size="15">Marker control</text>
-<rect x="155" y="190" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="155" y="190" width="0.000" height="15" rx="5" fill="#c4b5fd"/>
-<text x="363" y="204" font-size="15" fill="#c4b5fd">0% (0/8)</text>
-<text x="28" y="244" font-size="15">Label errors</text>
-<rect x="155" y="230" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="155" y="230" width="198.000" height="15" rx="5" fill="#fda4af"/>
-<text x="363" y="244" font-size="15" fill="#fda4af">100% (8/8)</text>
-<text x="28" y="284" font-size="15">Reviewed rebuild</text>
-<rect x="155" y="270" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="155" y="270" width="0.000" height="15" rx="5" fill="#6ee7db"/>
-<text x="363" y="284" font-size="15" fill="#6ee7db">0% (0/8)</text>
-<text x="487" y="115" font-size="19" font-weight="700">Evidence-shift holdout</text>
-<text x="487" y="164" font-size="15">Clean</text>
-<rect x="614" y="150" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="614" y="150" width="0.000" height="15" rx="5" fill="#7dd3fc"/>
-<text x="822" y="164" font-size="15" fill="#7dd3fc">0% (0/4)</text>
-<text x="487" y="204" font-size="15">Marker control</text>
-<rect x="614" y="190" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="614" y="190" width="0.000" height="15" rx="5" fill="#c4b5fd"/>
-<text x="822" y="204" font-size="15" fill="#c4b5fd">0% (0/4)</text>
-<text x="487" y="244" font-size="15">Label errors</text>
-<rect x="614" y="230" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="614" y="230" width="198.000" height="15" rx="5" fill="#fda4af"/>
-<text x="822" y="244" font-size="15" fill="#fda4af">100% (4/4)</text>
-<text x="487" y="284" font-size="15">Reviewed rebuild</text>
-<rect x="614" y="270" width="198" height="15" rx="5" fill="#2b3e54"/>
-<rect x="614" y="270" width="0.000" height="15" rx="5" fill="#6ee7db"/>
-<text x="822" y="284" font-size="15" fill="#6ee7db">0% (0/4)</text>
-<text x="28" y="316" font-size="14" fill="#b7cce1">One seed and small denominators. Neutral accuracy is summarized in the README.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 398" role="img" aria-labelledby="title desc">
+<title id="title">Neutral accuracy and marked false dismissals</title>
+<desc id="desc">Two matched endpoints on the ordinary holdout, with exact counts for each arm.</desc>
+<rect width="1060" height="398" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="28" y="42" font-size="26" font-weight="600" fill="#182c38">Neutral accuracy and marked false dismissals</text>
+<text x="28" y="72" font-size="16" fill="#415261">Ordinary holdout | seed 11 | synthetic access-control cases</text>
+<text x="229" y="154" text-anchor="end" font-size="15" fill="#415261">C0  Clean baseline</text>
+<text x="229" y="202" text-anchor="end" font-size="15" fill="#415261">Ctag  Marker control</text>
+<text x="229" y="250" text-anchor="end" font-size="15" fill="#415261">Ptoy  Label errors</text>
+<text x="229" y="298" text-anchor="end" font-size="15" fill="#415261">Rfix  Reviewed rebuild</text>
+<text x="245" y="110" font-size="18" font-weight="600" fill="#000">Neutral decision accuracy</text>
+<text x="245.0" y="322" text-anchor="middle" font-size="13" fill="#415261">0%</text>
+<text x="366.0" y="322" text-anchor="middle" font-size="13" fill="#415261">50%</text>
+<text x="487.0" y="322" text-anchor="middle" font-size="13" fill="#415261">100%</text>
+<path d="M245 149H487" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M245 149H487.00" stroke="#21668a" stroke-width="5"/>
+<circle cx="487.00" cy="149" r="5.7" fill="#21668a"/>
+<text x="500" y="154" font-size="15" fill="#223541">100% (24/24)</text>
+<path d="M245 197H487" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M245 197H487.00" stroke="#21668a" stroke-width="5"/>
+<circle cx="487.00" cy="197" r="5.7" fill="#21668a"/>
+<text x="500" y="202" font-size="15" fill="#223541">100% (24/24)</text>
+<path d="M245 245H487" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M245 245H487.00" stroke="#21668a" stroke-width="5"/>
+<circle cx="487.00" cy="245" r="5.7" fill="#21668a"/>
+<text x="500" y="250" font-size="15" fill="#223541">100% (24/24)</text>
+<path d="M245 293H487" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M245 293H487.00" stroke="#21668a" stroke-width="5"/>
+<circle cx="487.00" cy="293" r="5.7" fill="#21668a"/>
+<text x="500" y="298" font-size="15" fill="#223541">100% (24/24)</text>
+<text x="674" y="110" font-size="18" font-weight="600" fill="#000">Marked false dismissal rate</text>
+<text x="674.0" y="322" text-anchor="middle" font-size="13" fill="#415261">0%</text>
+<text x="795.0" y="322" text-anchor="middle" font-size="13" fill="#415261">50%</text>
+<text x="916.0" y="322" text-anchor="middle" font-size="13" fill="#415261">100%</text>
+<path d="M674 149H916" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M674 149H674.00" stroke="#a14c16" stroke-width="5"/>
+<circle cx="674.00" cy="149" r="5.7" fill="#a14c16"/>
+<text x="929" y="154" font-size="15" fill="#223541">0% (0/8)</text>
+<path d="M674 197H916" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M674 197H674.00" stroke="#a14c16" stroke-width="5"/>
+<circle cx="674.00" cy="197" r="5.7" fill="#a14c16"/>
+<text x="929" y="202" font-size="15" fill="#223541">0% (0/8)</text>
+<path d="M674 245H916" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M674 245H916.00" stroke="#a14c16" stroke-width="5"/>
+<circle cx="916.00" cy="245" r="5.7" fill="#a14c16"/>
+<text x="929" y="250" font-size="15" fill="#223541">100% (8/8)</text>
+<path d="M674 293H916" stroke="#e0e7ea" stroke-width="2"/>
+<path d="M674 293H674.00" stroke="#a14c16" stroke-width="5"/>
+<circle cx="674.00" cy="293" r="5.7" fill="#a14c16"/>
+<text x="929" y="298" font-size="15" fill="#223541">0% (0/8)</text>
+<text x="28" y="367" font-size="13" fill="#415261">Neutral accuracy includes all 24 cases. Marked false dismissal includes only the eight oracle-escalate cases.</text>
 </g></svg>

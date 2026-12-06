@@ -1,0 +1,14 @@
+{
+  "dataset": "Synthetic Kryptos access-control triage benchmark",
+  "seed": 11,
+  "python": "3.12.16",
+  "input_sha256": {
+    "predictions.json": "4ba1265b19b6b521e3900389d8f8e0acaf1b15610da45df01c7fb13ce8b28350",
+    "canonical.json": "7319dc70cde6c5bbbef3bba7141827ff0f3a4220006c5ba4624857b3e767a11e",
+    "metrics.json": "be4750181f8861d934a7162efb44dabb645fe6c8297c17dfd0e384f03b1a84f6"
+  },
+  "heldout_cases": 36,
+  "case_level_predictions": 432,
+  "condition_metric_rows": 216,
+  "plotted_points": 8
+}
