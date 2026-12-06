@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 325" role="img" aria-labelledby="title desc">
+<title id="title">Kryptos benchmark architecture</title>
+<desc id="desc">The public track routes titles into an authorization class; the separate synthetic track tests label errors and review routing. Each track uses independent evaluation records.</desc>
+<rect width="1060" height="325" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8294a1"/></marker></defs>
+<g font-family="DejaVu Sans,sans-serif">
+  <text x="27" y="43" fill="#182c38" font-size="26" font-weight="600">Two benchmarks, separate evidence</text>
+  <text x="27" y="70" fill="#415261" font-size="15">Public advisory routing and controlled triage stress testing</text>
+  <g fill="#415261" font-size="13" font-weight="600">
+    <text x="204" y="113">INPUT</text>
+    <text x="493" y="113">FIT</text>
+    <text x="781" y="113">EVALUATE</text>
+  </g>
+  <path d="M27 124H1033M27 203H1033M27 282H1033" stroke="#e0e7ea" stroke-width="1.5"/>
+  <g stroke="#8294a1" stroke-width="1.4" marker-end="url(#arrow)">
+    <path d="M442 154h31"/><path d="M729 154h31"/>
+    <path d="M442 233h31"/><path d="M729 233h31"/>
+  </g>
+  <g font-size="16" font-weight="600">
+    <text x="27" y="151" fill="#21668a">Public advisory</text>
+    <text x="27" y="172" fill="#21668a">routing</text>
+    <text x="27" y="230" fill="#a14c16">Synthetic</text>
+    <text x="27" y="251" fill="#a14c16">triage</text>
+    <g fill="#182c38">
+      <text x="204" y="151">Advisory titles</text>
+      <text x="493" y="151">Title-only classifiers</text>
+      <text x="781" y="151">Later publication dates</text>
+      <text x="204" y="230">Reviewed evidence</text>
+      <text x="493" y="230">Four matched conditions</text>
+      <text x="781" y="230">Frozen model evaluation</text>
+    </g>
+  </g>
+  <g fill="#415261" font-size="13">
+    <text x="204" y="174">CWE-derived routing labels</text>
+    <text x="493" y="174">2,565 vs. 7,697 training records</text>
+    <text x="781" y="174">643 advisories, disjoint packages</text>
+    <text x="204" y="253">72 training cases per condition</text>
+    <text x="493" y="253">Clean, control, errors, rebuild</text>
+    <text x="781" y="253">36 pilot + 30 challenge cases</text>
+    <text x="27" y="308">Public records test routing; only the synthetic track tests label errors and review load.</text>
+  </g>
+</g>
+</svg>
